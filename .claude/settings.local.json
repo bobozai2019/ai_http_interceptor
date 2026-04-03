@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist)",
+      "Bash(python test_gui.py)",
+      "Bash(python test_gui_manual.py)",
+      "Bash(netstat -ano)",
+      "Bash(curl -x http://127.0.0.1:8082 -k https://api.deepseek.com/anthropic/v1/messages -H \"Content-Type: application/json\" -d '{\"model\":\"test\",\"messages\":[{\"role\":\"user\",\"content\":\"test\"}]}' -v)"
+    ]
+  }
+}
