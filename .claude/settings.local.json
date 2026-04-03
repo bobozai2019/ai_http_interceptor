@@ -17,7 +17,8 @@
       "Bash(python test_interceptor_direct.py)",
       "Bash(findstr /I \"python mitm\")",
       "Bash(findstr \"python\")",
-      "Bash(git config:*)"
+      "Bash(git config:*)",
+      "Bash(git add:*)"
     ]
   }
 }
