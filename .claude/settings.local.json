@@ -5,7 +5,15 @@
       "Bash(python test_gui.py)",
       "Bash(python test_gui_manual.py)",
       "Bash(netstat -ano)",
-      "Bash(curl -x http://127.0.0.1:8082 -k https://api.deepseek.com/anthropic/v1/messages -H \"Content-Type: application/json\" -d '{\"model\":\"test\",\"messages\":[{\"role\":\"user\",\"content\":\"test\"}]}' -v)"
+      "Bash(curl -x http://127.0.0.1:8082 -k https://api.deepseek.com/anthropic/v1/messages -H \"Content-Type: application/json\" -d '{\"model\":\"test\",\"messages\":[{\"role\":\"user\",\"content\":\"test\"}]}' -v)",
+      "Bash(findstr /I \"mitm\")",
+      "Bash(findstr \":8082\")",
+      "Bash(tasklist:*)",
+      "Bash(findstr \"20028\")",
+      "Bash(wmic process:*)",
+      "Bash(python -c ':*)",
+      "Bash(curl -x http://127.0.0.1:8082 -k https://api.openai.com/v1/models -H \"Authorization: Bearer test\" -v)",
+      "Bash(ls -lht *.log)"
     ]
   }
 }
