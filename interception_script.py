@@ -46,6 +46,14 @@ TARGET_HOSTS = [
     "api.perplexity.ai",
     "claude.ai",
     "chatgpt.com",
+
+    # Anthropic API
+    "api.anthropic.com",
+    "anthropic.com",
+
+    # AI 代理服务
+    "api.aigocode.com",
+    "aigocode.com",
 ]
 
 # 日志输出目录
